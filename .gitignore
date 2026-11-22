@@ -13,3 +13,6 @@ data/clean/*
 !data/clean/.gitkeep
 
 # data/raw/ IS committed: the 2025 source file is small and keeps the project reproducible
+
+# Private tutor progress log (lives in the private aprendiendo-spark repo)
+PROGRESS.md
